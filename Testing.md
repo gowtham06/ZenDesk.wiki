@@ -1,0 +1,30 @@
+# Testing
+## Unit testing 
+- Check for mongodb connection
+- Check for MongoDB connection closure
+- Search with null_parameter
+- Search with multiple value parameter
+- Search with Boolean Values
+- Search with empty values
+- Search with Interger values
+- Search with String values
+
+## Integration testing
+- Check for proper execution flow of command line inputs
+- Check for display for searchable parameters
+- Check for looping 
+# To execute the testing script
+```sh
+$ python -m unittest app/Test.py 
+```
+You should be able to see last few lines as
+```sh
+.......
+----------------------------------------------------------------------
+Ran 9 tests in 0.334s
+
+OK
+```
+
+
+
