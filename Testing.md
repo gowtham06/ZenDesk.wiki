@@ -10,6 +10,7 @@
 - Search with String values
 
 ## Integration testing
+Please refer to [TestsInput](https://github.com/gowtham06/ZenDesk/tree/master/app/TestsInput) for testing integrations test cases
 - Check for proper execution flow of command line inputs
 - Check for display for searchable parameters
 - Check for looping 
