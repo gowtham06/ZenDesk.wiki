@@ -1,9 +1,9 @@
 # Testing
 Below are some of the test cases considered for testing
 ## Unit testing 
-- Check for mongodb connection
+- Check for MongoDB connection
 - Check for MongoDB connection closure
-- Search with null_parameter
+- Search with Null_parameter
 - Search with multiple value parameter
 - Search with Boolean Values
 - Search with empty values
